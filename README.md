@@ -146,16 +146,15 @@ df3.head()
 
 
 ## OUTPUT
-<img width="993" height="541" alt="image" src="https://github.com/user-attachments/assets/1ee82969-6d99-44c7-ab21-75453c044d48" />
-
+<img width="454" height="252" alt="image" src="https://github.com/user-attachments/assets/71c5d642-5cef-4c2f-bcef-7b925c1edd28" />
 
 ```
 #FEATURE SELECTION:
-df=pd.read_csv("/content/income(1) (1).csv")
+df=pd.read_csv("income(1) (1).csv")
 df.info()
 ```
 ## OUTPUT
-<img width="1195" height="636" alt="image" src="https://github.com/user-attachments/assets/b8bb3cc0-86c0-417f-9bb1-d2bbb7620d7a" />
+<img width="494" height="468" alt="image" src="https://github.com/user-attachments/assets/2fd6016b-cd29-45a2-b7f5-1b563a71a72e" />
 
 
 ```
@@ -166,7 +165,7 @@ df_null_sum
 
 ## OUTPUT
 
-<img width="741" height="761" alt="image" src="https://github.com/user-attachments/assets/c30d5a89-022a-4443-a6d0-b74b058d46eb" />
+<img width="315" height="340" alt="image" src="https://github.com/user-attachments/assets/fa2f7584-9236-48de-93b9-c5e87e60a52b" />
 
 ```
 # Chi_Square
@@ -185,8 +184,7 @@ df[categorical_columns] = df[categorical_columns].astype('category')
 df[categorical_columns]
 ```
 ## OUTPUT
-<img width="1721" height="883" alt="image" src="https://github.com/user-attachments/assets/7708a646-4a3f-4abe-99d9-952b406546a9" />
-
+<img width="1197" height="558" alt="image" src="https://github.com/user-attachments/assets/6dd46734-1e0f-475d-ba7c-ffbf5e3da7f7" />
 
 ```
 df[categorical_columns] = df[categorical_columns].astype('category')
@@ -196,7 +194,8 @@ df[categorical_columns]
 ```
 
 ## OUTPUT
-<img width="1259" height="742" alt="image" src="https://github.com/user-attachments/assets/43b37d63-95a7-4329-8455-231decaf2402" />
+<img width="905" height="520" alt="image" src="https://github.com/user-attachments/assets/bc471a69-5a7b-4d0f-95c1-a8dab310c23b" />
+
 
 ```
 X = df.drop(columns=['SalStat'])
@@ -216,17 +215,18 @@ rf.fit(X_train, y_train)
 ```
 
 ## OUTPUT
-<img width="1295" height="330" alt="image" src="https://github.com/user-attachments/assets/f47ed77e-7798-4fa8-b11d-2a3d9a796626" />
+<img width="495" height="129" alt="image" src="https://github.com/user-attachments/assets/823ec4df-6658-4501-83ef-40feb2e01e3e" />
 
 ```
 y_pred = rf.predict(X_test)
-df=pd.read_csv("/content/income(1) (1).csv")
+df=pd.read_csv("income(1) (1).csv")
 df.info()
 ```
 
 
 ## OUTPUT
-<img width="1003" height="628" alt="image" src="https://github.com/user-attachments/assets/8aeee1d2-7b4b-4cf9-9b24-617ead728bc2" />
+<img width="698" height="473" alt="image" src="https://github.com/user-attachments/assets/700b0986-8100-4b60-b712-f9a20b8c3784" />
+
 
 
 ```
@@ -238,7 +238,8 @@ df[categorical_columns]
 ```
 
 ## OUTPUT
-<img width="1453" height="760" alt="image" src="https://github.com/user-attachments/assets/509d7742-e0ac-48be-904a-f48f5a7aa789" />
+<img width="1218" height="556" alt="image" src="https://github.com/user-attachments/assets/0cbcf6f0-569a-472f-8d49-3c8df97496cd" />
+
 
 
 ```
@@ -248,7 +249,8 @@ df[categorical_columns]
 
 ## OUTPUT
 
-<img width="1247" height="669" alt="image" src="https://github.com/user-attachments/assets/a57aac5d-435e-4c95-a99b-96c1aea535bb" />
+<img width="1048" height="571" alt="image" src="https://github.com/user-attachments/assets/8394c9d7-bdbd-4376-8b86-ec716f10ad26" />
+
 
 ```
 
@@ -264,8 +266,7 @@ print(selected_features_chi2)
 
 
 ## OUTPUT
-
-<img width="1209" height="406" alt="image" src="https://github.com/user-attachments/assets/94e9ade3-33a5-4449-bdc5-58c72f0f0a62" />
+<img width="866" height="102" alt="image" src="https://github.com/user-attachments/assets/3c190345-4247-4b92-939c-d0820700566d" />
 
 
 ```
@@ -286,7 +287,7 @@ rf.fit(X_train, y_train)
 
 ## OUTPUT
 
-<img width="1313" height="470" alt="image" src="https://github.com/user-attachments/assets/43a157c7-f314-4e86-ab27-53da15a254f1" />
+<img width="406" height="133" alt="image" src="https://github.com/user-attachments/assets/c1ba6912-badb-479e-b97f-05a387129dfc" />
 
 
 ```
@@ -299,7 +300,8 @@ print(f"Model accuracy using selected features: {accuracy}")
 
 ## OUTPUT
 
-<img width="1235" height="193" alt="image" src="https://github.com/user-attachments/assets/4c1fb452-e5d1-4001-ab3e-b4a18344c0b1" />
+<img width="601" height="41" alt="image" src="https://github.com/user-attachments/assets/ccff28e6-72a9-43ec-807f-9b546768f296" />
+
 
 
 ```
@@ -309,7 +311,8 @@ print(f"Model accuracy using selected features: {accuracy}")
 
 ## OUTPUT
 
-<img width="1766" height="485" alt="image" src="https://github.com/user-attachments/assets/b3de7d8a-3bcd-450f-b054-7ed0d5c879af" />
+<img width="1519" height="381" alt="image" src="https://github.com/user-attachments/assets/599bc410-5674-4a78-afc9-af36fd076686" />
+
 
 
 ```
@@ -341,7 +344,8 @@ df[categorical_columns]
 ```
 ## OUTPUT
 
-<img width="1359" height="780" alt="image" src="https://github.com/user-attachments/assets/1c020df4-6f23-43f1-a564-742813cafc50" />
+<img width="987" height="553" alt="image" src="https://github.com/user-attachments/assets/6b35e92f-9935-463f-b810-ea4ab9fd8994" />
+
 
 ```
 X = df.drop(columns=['SalStat'])
@@ -361,7 +365,8 @@ print(selected_features_anova)
 ```
 ## OUTPUT
 
-<img width="1329" height="191" alt="image" src="https://github.com/user-attachments/assets/3b3ddcff-1347-45bd-a0de-c682721a6812" />
+<img width="1046" height="602" alt="image" src="https://github.com/user-attachments/assets/14b4b9eb-8a11-47e9-bcad-232de94a8803" />
+
 
 
 
@@ -394,10 +399,6 @@ df[categorical_columns] = df[categorical_columns].apply(lambda x: x.cat.codes)
 ```
 df[categorical_columns]
 ```
-## OUTPUT
-
-<img width="1496" height="679" alt="image" src="https://github.com/user-attachments/assets/2030b6ef-7828-406d-93d2-097f8ac96beb" />
-
 
 ```
 X = df.drop(columns=['SalStat'])
@@ -415,11 +416,6 @@ n_features_to_select =6
 rfe = RFE(estimator=logreg, n_features_to_select=n_features_to_select)
 rfe.fit(X, y)
 ```
-## OUTPUT
-
-<img width="1655" height="702" alt="image" src="https://github.com/user-attachments/assets/7ed7cf84-dcb9-4ce3-9d26-029b508b519d" />
-
-<img width="1777" height="793" alt="image" src="https://github.com/user-attachments/assets/d49f5b8d-7ddc-46be-87d7-bb4601c68f16" />
 
 
 # RESULT:
