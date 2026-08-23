@@ -124,17 +124,6 @@ df3.head()
 
 
 ```
-df[['Height','Weight']]=scaler.fit_transform(df[['Height','Weight']])
-df
-```
-
-
-
-## OUTPUT
-<img width="1316" height="680" alt="image" src="https://github.com/user-attachments/assets/4c189bc0-a918-4a16-8798-b125182ba565" />
-
-
-```
 #ROBUST SCALING
 from sklearn.preprocessing import RobustScaler
 scaler = RobustScaler()
